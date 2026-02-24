@@ -1,5 +1,13 @@
 # 💫 About Me:
-<br>Open-source projects that involve data science, machine learning models, or applied Python tools.<br>Improving model accuracy, UI/UX for predictions, and backend deployment suggestions for Python web apps.<br>Deeper ML techniques, time-series forecasting methods, and best practices for building production-ready applications.<br>Stock prediction workflows, Python coding, and making data-driven tools.<br>I’ve built a project that combines technical analysis and machine learning to forecast financial data patterns
+My name is Chris Reji George, and I’m a B.Tech student in Artificial Intelligence at the National Institute of Technology, Surat.<br><br>
+
+I’m deeply interested in applied machine learning, especially in building systems that move beyond experimentation and actually work in real-world environments. I enjoy working across the full ML pipeline — from data collection and feature engineering to model training, evaluation, and deployment.<br><br>
+
+One of my key areas of focus is financial time-series forecasting. I’ve built a project that combines technical analysis with machine learning models to identify and forecast market patterns. This includes multi-horizon predictions, structured backtesting workflows, and confidence-based outputs. For me, improving model accuracy isn’t just about optimizing metrics — it’s about robustness, validation, and understanding the behavior of the model under different market conditions.<br><br>
+
+I’m also interested in building production-ready systems. I focus on improving UI/UX for prediction tools, designing clean and intuitive interfaces, and structuring backend deployment for Python-based web applications. I enjoy thinking about scalability, performance, and how data-driven tools can be made reliable and user-friendly.<br><br>
+
+I’m particularly curious about deeper machine learning techniques, advanced time-series methods, and building scalable applications that bridge research concepts with practical implementation.
 
 
 ## 🌐 Socials:
